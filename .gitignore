@@ -1,0 +1,6 @@
+# Price data is downloaded from Yahoo Finance on the first run
+data/prices.csv
+
+# macOS and Jupyter files
+.DS_Store
+.ipynb_checkpoints/

@@ -1,0 +1,4 @@
+Hakupäivä: 2026-11-26
+yfinance-versio: 1.8.0
+Tickerit: ['GLD', 'SPY', 'IEF', 'DBC', 'BIL', 'TLT']
+Aloituspäivä: 2000-05-01
