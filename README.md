@@ -1,4 +1,4 @@
-# Multi-asset trend-following strategy
+# Momentum-Based Asset Allocation Backtest
 
 ## Overview
 This project tests a momentum strategy on four ETFs, SPY, IEF, GLD and DBC (US equities, Treasuries, gold and commodities), from June 2007 to October 2026. Each ETF has a fixed 25% weight. A position moves to cash when the ETF's 12-month return is negative and back to the ETF when the return is positive. I compare the strategy with a 60% stocks, 40% bonds portfolio to see whether it beats a typical portfolio, and with an equal-weight portfolio of the same ETFs to see whether the signal itself adds return or reduces risk. After costs, the strategy had a lower annual return than the 60/40 portfolio (6.6% vs. 7.9%) but a much smaller maximum drawdown (-17.2% vs. -29.5%). The drawdown advantage held in all sensitivity tests, and the Sharpe ratio was similar.
